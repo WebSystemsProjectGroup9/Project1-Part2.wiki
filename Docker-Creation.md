@@ -59,21 +59,23 @@ sudo apt update && sudo apt install -y docker.io
 ```
 sudo systemctl enable --now docker
 ```
-## 3. Clone the project from Github to Apache directory and go in
+## 3. Build Image and Container
+
+1. Clone the project from Github to Apache directory and go in
 ```
 git clone https://github.com/WebSystemsProjectGroup9/Project1-Part2.git
 cd Project1-Part2
 ```
-4. Build the Docker Image
+2. Build the Docker Image
 ```
 sudo docker build -t project1-apache -f DockerContainer/Dockerfile .
 ```
-5. Run the Docker Container
+3. Run the Docker Container
 ```
 sudo docker run -d -p 80:80 project1-apache
 ```
 
-6. Access the Website with the ip
+4. Access the Website with the ip
 
 <img width="1874" height="auto" alt="image" src="https://github.com/user-attachments/assets/76fd626b-9b00-44c1-b230-f4251b2a99cc" />
 
