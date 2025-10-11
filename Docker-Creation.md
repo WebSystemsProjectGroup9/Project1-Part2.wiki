@@ -2,7 +2,7 @@
 
 ## Dockerfile for Apache Deployment
 
-### 1. Build Vite project to dist/
+1. Build Vite project to dist/
 ```
 FROM node:20 AS build
 WORKDIR /app
@@ -11,21 +11,21 @@ RUN npm install
 COPY . .
 ```
 
-### 2. Build Vite project to dist/
+2. Build Vite project to dist/
 ```
 RUN npm run build
 ```
 
-### 3. Apache (httpd) Server Stage Copy built static files to Apache document root
+3. Apache (httpd) Server Stage Copy built static files to Apache document root
 ```
 FROM httpd:2.4
 COPY --from=build /app/dist/ /usr/local/apache2/htdocs/
 ```
-### 4. Expose HTTP port
+4. Expose HTTP port
 ```
 EXPOSE 80
 ```
-### 5. Start Apache in foreground
+5. Start Apache in foreground
 ```
 CMD ["httpd-foreground"]
 ```
@@ -51,29 +51,29 @@ CMD ["httpd-foreground"]
 
 ## 2. Install Apache Web Server
 
-### 1. Update and install Apache:
+1. Update and install Apache:
 ```
 sudo apt update && sudo apt install -y docker.io
 ```
-### 2. Enable docker
+2. Enable docker
 ```
 sudo systemctl enable --now docker
 ```
-### 3. Clone the project from Github to Apache directory and go in
+3. Clone the project from Github to Apache directory and go in
 ```
 git clone https://github.com/WebSystemsProjectGroup9/Project1-Part2.git
 cd Project1-Part2
 ```
-### 4. Build the Docker Image
+4. Build the Docker Image
 ```
 sudo docker build -t project1-apache -f DockerContainer/Dockerfile .
 ```
-### 5. Run the Docker Container
+5. Run the Docker Container
 ```
 sudo docker run -d -p 80:80 project1-apache
 ```
 
-### 6. Access the Website with the ip
+6. Access the Website with the ip
 
 <img width="1874" height="auto" alt="image" src="https://github.com/user-attachments/assets/76fd626b-9b00-44c1-b230-f4251b2a99cc" />
 
