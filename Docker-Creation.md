@@ -96,3 +96,45 @@ sudo docker run -d -p 80:80 project1-apache
 <img width="1920" height="auto" alt="image" src="https://github.com/user-attachments/assets/5d6a03ff-a17a-4102-b8c0-c27abc0f1b3f" />
 
 <img width="1918" height="auto" alt="image" src="https://github.com/user-attachments/assets/55dd010a-c777-4fb6-9a04-62eaa407ac07" />
+
+
+# Deploy Locally and pull the image
+
+## Create image and container locally
+
+1. Build Docker image
+```
+docker build -t project1-apache -f DockerContainer/Dockerfile .
+```
+2. Create label for the image
+```
+docker tag project1-apache websystemsg9project/project1-apache:latest
+```
+3. Push to docker hub
+
+<img width="1272" height="auto" alt="image" src="https://github.com/user-attachments/assets/4c6ef335-9e95-4525-bc4b-13f3acbbdacc" />
+
+## EC2 Pull image and run docker container
+
+1. Update and install Apache:
+```
+sudo apt update && sudo apt install -y docker.io
+```
+2. Enable docker
+```
+sudo systemctl enable --now docker
+```
+
+3. Pull the image in docker hub into EC2
+```
+sudo docker pull websystemsg9project/project1-apache:latest
+```
+4. Run the Docker Container
+```
+sudo docker run -d -p 80:80 websystemsg9project/project1-apache:latest
+```
+
+5. Access the Website with the ip
+Interface is the same as previous 
+
+<img width="880" height="auto" alt="image" src="https://github.com/user-attachments/assets/68fcd846-61f8-439a-a8f4-5a00b1ace8d1" />
