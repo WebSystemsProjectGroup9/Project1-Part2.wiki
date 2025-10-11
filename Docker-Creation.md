@@ -59,7 +59,7 @@ sudo apt update && sudo apt install -y docker.io
 ```
 sudo systemctl enable --now docker
 ```
-3. Clone the project from Github to Apache directory and go in
+## 3. Clone the project from Github to Apache directory and go in
 ```
 git clone https://github.com/WebSystemsProjectGroup9/Project1-Part2.git
 cd Project1-Part2
