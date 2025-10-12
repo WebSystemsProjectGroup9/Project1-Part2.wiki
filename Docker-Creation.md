@@ -73,25 +73,24 @@ sudo docker run -d -p 80:80 project1-apache
 
 4. Access the Website with the ip
 
-<img width="1874" height="auto" alt="image" src="https://github.com/user-attachments/assets/76fd626b-9b00-44c1-b230-f4251b2a99cc" />
+<img width="1909" height="auto" alt="image" src="https://github.com/user-attachments/assets/7ba4645a-703c-4154-b509-5e924ce90e8d" />
 
-<img width="1902" height="auto" alt="image" src="https://github.com/user-attachments/assets/76c0863b-e1f5-4c6c-967f-061f444116f3" />
+<img width="1910" height="auto" alt="image" src="https://github.com/user-attachments/assets/ae80109f-df36-411a-838f-b1365b99085c" />
 
-<img width="1920" height="auto" alt="image" src="https://github.com/user-attachments/assets/03670e61-15b1-4137-8b77-f68147881f22" />
+<img width="1914" height="auto" alt="image" src="https://github.com/user-attachments/assets/11e42394-37fe-4e56-a9da-00dcfb6e641f" />
 
-<img width="1916" height="auto" alt="image" src="https://github.com/user-attachments/assets/dbf5226a-ea4d-448c-8567-a7399de4bd04" />
+<img width="1914" height="auto" alt="image" src="https://github.com/user-attachments/assets/cb17971a-156f-4f57-8a5c-d737f3647c9a" />
 
-<img width="1915" height="auto" alt="image" src="https://github.com/user-attachments/assets/369471ef-bd1b-4518-b8a2-b381ece49df0" />
+<img width="1909" height="auto" alt="image" src="https://github.com/user-attachments/assets/899f9a46-f518-4173-8657-e12b2d5b4f2d" />
 
-<img width="1039" height="auto" alt="image" src="https://github.com/user-attachments/assets/64398557-9a9f-4759-b4ee-b789fbb27e0e" />
+<img width="1920" height="auto" alt="image" src="https://github.com/user-attachments/assets/e5cd9da7-abcd-44d5-809e-8a6ccb5bbce4" />
 
-<img width="434" height="auto" alt="image" src="https://github.com/user-attachments/assets/6f891b4f-80de-48dd-a53b-4d49463a6f83" />
 
-<img width="1349" height="auto" alt="image" src="https://github.com/user-attachments/assets/40c23f2e-c535-4701-9690-55082c8296f7" />
+<img width="1284" height="auto" alt="image" src="https://github.com/user-attachments/assets/ab9b08cc-8d8a-4c59-9702-eb4609859057" />
 
-<img width="1920" height="auto" alt="image" src="https://github.com/user-attachments/assets/5d6a03ff-a17a-4102-b8c0-c27abc0f1b3f" />
+<img width="1276" height="auto" alt="image" src="https://github.com/user-attachments/assets/9e5e71f8-932b-42d0-8148-1ff866c6a5ca" />
 
-<img width="1918" height="auto" alt="image" src="https://github.com/user-attachments/assets/55dd010a-c777-4fb6-9a04-62eaa407ac07" />
+<img width="1189" height="auto" alt="image" src="https://github.com/user-attachments/assets/f0092fea-b68d-4b0c-a140-716a7b01ceb2" />
 
 
 # Deploy Locally and pull the image
