@@ -9,23 +9,19 @@ WORKDIR /app
 COPY package*.json ./
 RUN npm install
 COPY . .
-```
-
-2. Build Vite project to dist/
-```
 RUN npm run build
 ```
 
-3. Apache (httpd) Server Stage Copy built static files to Apache document root
+2. Apache (httpd) Server Stage Copy built static files to Apache document root
 ```
 FROM httpd:2.4
 COPY --from=build /app/dist/ /usr/local/apache2/htdocs/
 ```
-4. Expose HTTP port
+3. Expose HTTP port
 ```
 EXPOSE 80
 ```
-5. Start Apache in foreground
+4. Start Apache in foreground
 ```
 CMD ["httpd-foreground"]
 ```
