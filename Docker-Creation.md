@@ -51,7 +51,7 @@ CMD ["httpd-foreground"]
 
 ## 2. Install Apache Web Server
 
-1. Update and install Apache:
+1. Update and install Docker:
 ```
 sudo apt update && sudo apt install -y docker.io
 ```
